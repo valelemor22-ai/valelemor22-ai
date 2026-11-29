@@ -5,6 +5,7 @@ Estudiante avanzado (3.er año) de **Ingeniería en Sistemas de Información (UN
 
 - **Email laboral:** [valentinolemor.dev@gmail.com](mailto:valentinolemor.dev@gmail.com)
 - **LinkedIn:** [linkedin.com/in/valentino-lemor-884665382](https://www.linkedin.com/in/valentino-lemor-884665382)
+- **mi portfolio:** [https://valentino-lemor.pages.dev] (https://valentino-lemor.pages.dev)
 
 ---
 
